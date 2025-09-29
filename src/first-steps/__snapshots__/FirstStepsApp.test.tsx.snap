@@ -1,0 +1,9 @@
+// Vitest Snapshot v1, https://vitest.dev/guide/snapshot.html
+
+exports[`FirstStepsApp > Shoul generate a snapShot to template button 1`] = `
+<div>
+  <button>
+    Cristhian, Daniel, Ana, Pepe
+  </button>
+</div>
+`;

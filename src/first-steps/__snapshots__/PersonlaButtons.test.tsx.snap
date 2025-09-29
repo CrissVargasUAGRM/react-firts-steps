@@ -1,0 +1,24 @@
+// Vitest Snapshot v1, https://vitest.dev/guide/snapshot.html
+
+exports[`PersonlaButtons > Shoul create a snatshop of PersonalButtons 1`] = `
+<div>
+  <h1>
+    Cristhian
+  </h1>
+  <img
+    alt="Cristhian Gonzalez"
+    src="https://i.pravatar.cc/150?img=3"
+  />
+  <h2>
+    Gonzalez
+  </h2>
+  <button>
+    30
+  </button>
+  <div>
+    <button>
+      Login
+    </button>
+  </div>
+</div>
+`;

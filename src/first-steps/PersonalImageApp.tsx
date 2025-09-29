@@ -1,4 +1,3 @@
-import exampleImage from "../assets/image-example.jpg";
 import styles from "../styles/PersonalImageApp.module.css";
 
 export function PersonalImageApp() {
